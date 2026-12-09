@@ -258,6 +258,7 @@ _Please read the [contribution guidelines](contributing.md) before contributing.
 - [Klak](https://github.com/keijiro/Klak) - A collection of scripts for creative coding with Unity.
 - [basil.js](https://basiljs.ch/) - Scripting (JS) in InDesign for designers and artists in the spirit of Processing.
 - [Konstrukt](https://github.com/MarcelMue/konstrukt) [Cross-platform] - A commandline tool to generate different scalable patterns as SVGs.
+- [Almighty 3D Tools](https://almighty.you/tools) - Browser-based 3D mesh, glTF/GLB, PBR texture and STL utilities for WebGL scenes and generative fabrication.
 
 ## Learning Resources
 
